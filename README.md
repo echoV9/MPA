@@ -17,15 +17,15 @@ MPCA-Bylaws/\
 └── versions/\
     ├── 1974-original.md\
     └── 2026-06-02-draft.md\
-\
+
 ## Contents
 
-- [Side-by-side comparison](comparison.md): clause-aligned analysis with stable issue IDs, source page references, and review priorities.\
-- [CSV comparison](comparison.csv): identical review entries for filtering or an issue tracker.\
-- [1974 text snapshot](versions/1974-original.md): manually transcribed from the scan, with line-wrap hyphens and formatting normalized; handwritten execution details and signatures represented by annotations. It should be independently proofread against the scan before use as an authoritative transcription.\
-- [2026-06-02 draft text snapshot](versions/2026-06-02-draft.md): extracted from the draft PDF text layer, normalized for headings and paragraph wrapping; repeating draft/page footers removed. The date and draft status are retained in its filename and this README.\
-- [Original PDF](sources/Original_ByLaws.pdf) and [draft PDF](sources/Modernized_ByLaws.pdf): original, unchanged source files; authoritative for wording in this review, not verified as current recorded instruments.\
-\
+- [Side-by-side comparison](comparison.md): clause-aligned analysis with stable issue IDs, source page references, and review priorities.
+- [CSV comparison](comparison.csv): identical review entries for filtering or an issue tracker.
+- [1974 text snapshot](versions/1974-original.md): manually transcribed from the scan, with line-wrap hyphens and formatting normalized; handwritten execution details and signatures represented by annotations. It should be independently proofread against the scan before use as an authoritative transcription.
+- [2026-06-02 draft text snapshot](versions/2026-06-02-draft.md): extracted from the draft PDF text layer, normalized for headings and paragraph wrapping; repeating draft/page footers removed. The date and draft status are retained in its filename and this README.
+- [Original PDF](sources/Original_ByLaws.pdf) and [draft PDF](sources/Modernized_ByLaws.pdf): original, unchanged source files; authoritative for wording in this review, not verified as current recorded instruments.
+
 ## Recommended Git workflow
 
 1. Commit the source PDFs, dated snapshots and comparison as the review record. Keep adoption status explicit.
