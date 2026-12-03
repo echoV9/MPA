@@ -50,5 +50,13 @@ MPCA-Bylaws/\
 
 ## Source file integrity (SHA-256)
 
+Top
+- `README.md` : `92148c06e19eb04d2716beafd1cba0feb656eddc4a1678d673da8a53eef5cd38`
+- `comparison.csv` : `5f62975042137299d65c246dd6d3ac4ac8d63b1071ff9b76c90856e022ff9534`
+- `comparison.md` : `a41acddce82e51a232f60036bda55a2fcf495e53d1b7db20433b4a6111ca4eb2`
+sources:
 - `Modernized_ByLaws.pdf`: `525441b9970e73a669a700833f21c86a162209414ee664f17b902699e16a69d3`
 - `Original_ByLaws.pdf`: `8cf43c73083a1e1ac707f8ce5ec53c20a5912fca8a11206b81cb9208526b2392`
+versions:
+- `1974-original.md`: `d5a914289eea2308a034fb7d88c27d8856fd379b18576f6519eeefa9171d019f`
+- `2026-06-02-draft.md`: `570f631788821bced6187c4685540366fd3e691d279b97240f4a2322002627bb`
